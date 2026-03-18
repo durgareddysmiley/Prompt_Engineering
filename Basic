@@ -1,0 +1,222 @@
+The main  thing in prompt engineering is to control output 
+Day 1 — Kill vague prompts
+
+Goal: Stop writing lazy prompts
+
+Task
+
+Take 5 topics (DSA / ML / SQL / anything)
+
+For each:
+
+Write a bad prompt
+
+Rewrite it into a high-quality prompt
+
+Compare outputs
+
+Example 1
+
+Bad:
+
+Explain linked list
+
+Better:
+
+Explain singly linked list with diagram, Python code, and one real-world use case
+
+Example 2
+
+Bad:
+
+What is SQL join
+
+Better:
+
+Explain INNER JOIN with one table example and output result
+
+👉 If your “better prompt” doesn’t clearly control output → you failed
+
+Day 2 — Force structure
+
+Goal: Learn to control output format
+
+Task
+
+Take 5 prompts and force structure like this:
+
+Step 1: Concept
+
+Step 2: Example
+
+Step 3: Code
+
+Step 4: Complexity
+
+Example 1
+
+Explain binary search with:
+
+Logic
+
+Dry run
+
+Python code
+
+Time complexity
+
+Example 2
+
+Explain normalization in DBMS in:
+
+4 bullet points
+
+1 table example
+
+👉 If output is messy → your instructions were unclear
+
+Day 3 — Constraints training
+
+Goal: Control length + style
+
+Task
+
+Write prompts with strict constraints
+
+Example 1
+
+Explain stack in exactly 5 points, each under 10 words
+
+Example 2
+
+Write Java code for palindrome check, no comments, variable names ≤ 3 chars
+
+👉 This trains precision. Most people suck here.
+
+Day 4 — Role-based prompting
+
+Goal: Change perspective of answers
+
+Task
+
+Use roles and compare outputs
+
+Example 1
+
+Act as a beginner teacher and explain recursion
+
+vs
+
+Act as a strict interviewer and explain recursion
+
+Example 2
+
+Act as a cricket analyst and explain why a team collapsed
+
+👉 If outputs feel same → your prompt is weak
+
+Day 5 — Iteration mastery (MOST IMPORTANT)
+
+Goal: Fix prompts step-by-step
+
+Task
+
+Take 3 bad prompts and refine them 3 times
+
+Example 1
+
+v1:
+
+Explain DP
+
+v2:
+
+Explain dynamic programming with example
+
+v3:
+
+Explain DP with 0/1 knapsack, step-by-step table filling
+
+Example 2
+
+v1:
+
+Write sorting code
+
+v2:
+
+Write quicksort code
+
+v3:
+
+Write quicksort with dry run and time complexity
+
+👉 If you stop at v1 or v2 → you’re still a beginner
+
+Day 6 — Few-shot prompting
+
+Goal: Teach AI using examples
+
+Task
+
+Give patterns and let AI continue
+
+Example 1
+
+2 → Even
+5 → Odd
+8 → Even
+11 → ?
+
+Example 2
+
+"I love this movie" → Positive
+"Worst experience ever" → Negative
+"Not good at all" → ?
+
+👉 This is how real AI workflows are built
+
+Day 7 — Real-world simulation
+
+Goal: Combine everything
+
+Task 1 (Coding)
+
+Act as interviewer.
+Ask 1 array problem.
+Then evaluate my solution strictly.
+
+Task 2 (Data Science)
+
+Analyze this dataset (describe columns).
+Give insights in 5 bullet points.
+Suggest 2 ML models with reason.
+
+Task 3 (Content)
+
+Write a cricket match analysis in 6 points, aggressive tone, include stats
+
+Brutal evaluation criteria (don’t ignore this)
+
+After each task, ask:
+
+Did I control output clearly?
+
+Did I remove ambiguity?
+
+Did I get EXACT format I asked?
+
+If NO → your prompt is still weak
+
+Final reality check
+
+If you do this properly:
+
+You’ll be ahead of 90% people in 7 days
+
+If you do this casually:
+
+You’ll stay average and blame AI
+
+If you want next level:
+I can review your Day 1 answers and tear them apart so you improve fast.
